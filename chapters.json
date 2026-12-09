@@ -1,0 +1,77 @@
+[
+  {
+    "file": "chapters/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · From requirement to model",
+    "part": "Semantics"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · The PlusCal layer",
+    "part": "Semantics"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Operators and functions",
+    "part": "Semantics"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Models and modules",
+    "part": "Semantics"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Process interleavings",
+    "part": "Semantics"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Time and fairness",
+    "part": "Semantics"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Checking algorithms",
+    "part": "Applications"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Modeling data structures",
+    "part": "Applications"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Refining state machines",
+    "part": "Applications"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Modeling business rules",
+    "part": "Applications"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Modeling MapReduce",
+    "part": "Applications"
+  },
+  {
+    "file": "chapters/a.md",
+    "title": "A · Logic and sets",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/b.md",
+    "title": "B · Model utility modules",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/c.md",
+    "title": "C · Reading a PlusCal translation",
+    "part": "Appendices"
+  }
+]
